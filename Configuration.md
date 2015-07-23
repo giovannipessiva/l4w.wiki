@@ -32,21 +32,21 @@ This is what you need to install locally to work on L4w.
 The project on GitHub can be opened as an Eclipse project.
 You can use the last version of Eclipse: https://eclipse.org/downloads/
 Choose the package for C/C++ developers, otherwise you will need this plugin:
-
 * C/C++ Development Tools (org.eclipse.cdt.feature.group - Eclipse CDT)
 
 Install these plugins:
-
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
 * TypeScript (com.palantir.typescript.feature.feature.group - Palantir Technologies, Inc.) from this update site: http://eclipse-update.palantir.com/eclipse-typescript/
 
-Create an empty project called "ProjectL4W", then open the Git perspective and clone this GH repository inside ProjectL4W: https://github.com/giovannipessiva/l4w.git
+Create an empty project called "ProjectL4W", then open the Git perspective and clone this repository inside ProjectL4W: https://github.com/giovannipessiva/l4w.git
 
 <a name="env_node" />
 
 ## Node.js
 You will need node.js:
 https://nodejs.org/
+And the express package:
+> `npm install express`
 
 <a name="env_typescript" />
 
@@ -69,13 +69,10 @@ Here follows a description of the build & deploy process.
 <a name="flow_local" />
 
 ## Local build process
-These are the build steps performed locally
-
 <a name="flow_typescript" />
 
 ### Typescript
-The Eclipse Project should be configured so Typescript files are automatically compiled into mirror js files.
-Both ts and js files should be pushed to the remote repo.
+The Eclipse Project is configured so Typescript files are automatically compiled into a single l4w.js file; this file should be pushed to the remote repo, together with the modified ts sources.
 
 <a name="flow_emstripten" />
 
@@ -86,8 +83,6 @@ Both the cpp sources and the final js file should be pushed to the remote repo.
 <a name="flow_remote" />
 
 ## Remote build process
-These are the build steps performed remotely
-
 <a name="flow_travis" />
 
 ### Travis
@@ -97,9 +92,8 @@ The build process will call a Grunt script, and then a shell script which will c
 <a name="flow_grunt" />
 
 ### Grunt
-Grunt will perform this tasks:
-* concat the js files (except the asm module and external libraries like JQuery), producing l4w.js
-* uglify the single js file, producing l4w.min.js
+Grunt will perform this task:
+* uglify the l4w.js file, producing l4w.min.js
 
 <a name="flow_shell" />
 
