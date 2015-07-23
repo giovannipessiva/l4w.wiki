@@ -1,4 +1,3 @@
-# Contents   
 1. <a href="#intro">Introduction</a>
 1. <a href="#environment">Developement environment</a>
   1. <a href="#env_eclipse">Eclipse</a>
