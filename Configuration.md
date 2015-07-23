@@ -76,7 +76,7 @@ The Eclipse Project is configured so Typescript files are automatically compiled
 
 <a name="flow_emstripten" />
 
-### >Emscripten
+### Emscripten
 ASM.js compilation should be configured through a custom Builder, and produce as output the l4w.asm.js file.
 Both the cpp sources and the final js file should be pushed to the remote repo.
 
