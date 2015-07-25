@@ -56,7 +56,7 @@ http://kripken.github.io/emscripten-site/
 
 Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
-<a name="heroku" />
+<a name="env_heroku" />
 ## Heroku
 If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
