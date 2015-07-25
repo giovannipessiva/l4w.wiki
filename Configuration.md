@@ -58,9 +58,9 @@ Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
 <a name="heroku" />
 ## Heroku
-If you want to test the application locally as an Heroku Node App, you should install the Heroku client:
+If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
-
+Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. C:\Program Files (x86)\Heroku\ is NOT ok).
 <a name="flow" />
 # Build and deploy
 Here follows a description of the build & deploy process.
