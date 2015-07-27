@@ -61,7 +61,11 @@ Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 <br>
-Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).
+Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).<br>
+You will need thede packages:
+> `npm install express`
+> `npm install serve-favicon`
+> `npm install compression`
 <a name="flow" />
 # Build and deploy
 Here follows a description of the build & deploy process.
