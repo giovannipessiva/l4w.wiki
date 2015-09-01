@@ -41,8 +41,9 @@ Create an empty project called "ProjectL4W", then open the Git perspective and c
 ## Node.js
 You will need node.js:
 https://nodejs.org/
-And the express package:
+and some packages:
 > `npm install express`
+> `npm install serve-favicon`
 
 <a name="env_typescript" />
 ## Typescript
