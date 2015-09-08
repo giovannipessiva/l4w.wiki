@@ -26,21 +26,20 @@ This is what you need to install locally to work on L4w.
 
 <a name="env_eclipse" />
 ## Eclipse
-The project on GitHub can be opened as an Eclipse project.
-You can use the last version of Eclipse: https://eclipse.org/downloads/
+The project on GitHub can be opened as an Eclipse project. You can use the last version of Eclipse: https://eclipse.org/downloads/  
 Choose the package for C/C++ developers, otherwise you will need this plugin:
 * C/C++ Development Tools (org.eclipse.cdt.feature.group - Eclipse CDT)
 
 Install these plugins:
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
 * TypeScript (com.palantir.typescript.feature.feature.group - Palantir Technologies, Inc.) from this update site: http://eclipse-update.palantir.com/eclipse-typescript/
-
+  
 Create an empty project called "ProjectL4W", then open the Git perspective and clone this repository inside ProjectL4W: https://github.com/giovannipessiva/l4w.git
 
 <a name="env_node" />
 ## Node.js
 You will need node.js:
-https://nodejs.org/
+https://nodejs.org/  
 and some packages:
 > `npm install express`
 > `npm install serve-favicon`
@@ -55,14 +54,14 @@ After you have installed node.js, you can download the command-line Typescript c
 ## ASM.js
 If you want to modify the asm.js module, you need to install Emscripten SDK:
 http://kripken.github.io/emscripten-site/
-
+  
 Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
 <a name="env_heroku" />
 ## Heroku
 If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
-<br>
+  
 Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).<br>
 <a name="flow" />
 # Build and deploy
