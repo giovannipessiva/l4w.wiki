@@ -82,7 +82,7 @@ Both the cpp sources and the final js file should be pushed to the remote repo.
 ## Remote build process
 <a name="flow_travis" />
 ### Travis
-Every commit on Master branch trigger a Travis CI build: https://travis-ci.org/giovannipessiva/l4w
+Every commit on Master branch trigger a Travis CI build: https://travis-ci.org/giovannipessiva/l4w  
 The build process will call a Grunt script, and then a shell script which will commit the build output to the Deploy branch.
 
 <a name="flow_grunt" />
