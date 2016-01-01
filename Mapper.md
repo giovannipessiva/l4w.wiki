@@ -1,5 +1,5 @@
 You can find the map editor here:
-http://l4w.herokuapp.com/edit
+https://l4w.herokuapp.com/edit
 
 Test commands:
 * F2: hide/show grid
