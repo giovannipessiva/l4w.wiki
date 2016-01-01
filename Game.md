@@ -1,5 +1,5 @@
 You can find it here:
-http://l4w.herokuapp.com/
+https://l4w.herokuapp.com/
 
 Test commands:
 * F1: show/hide FPS
