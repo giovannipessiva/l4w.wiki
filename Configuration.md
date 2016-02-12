@@ -1,10 +1,10 @@
 1. <a href="#intro">Introduction</a>
 1. <a href="#environment">Developement environment</a>
   1. <a href="#env_eclipse">Eclipse</a>
-  1. <a href="#env_typescript">Typescript</a>
   1. <a href="#env_node">Node.js</a>
-  1. <a href="#env_asm">ASM.js</a>
+  1. <a href="#env_typescript">Typescript</a>
   1. <a href="#env_heroku">Heroku</a>
+  1. <a href="#env_asm">ASM.js</a>
 1. <a href="#flow">Build and deploy</a>
   1. <a href="#flow_local">Local build process</a>
     1. <a href="#flow_typescript">Typescript</a>
@@ -17,11 +17,11 @@
     
 
 <a name="intro" />
-# Introduction
+# :one: Introduction
 L4w puts together different tools in order to achieve an automated flow that starts from the code on Eclipse and ends with a deployed app on Heroku; here you can find how that works.
 
 <a name="environment" />
-# Developement environment
+# :two: Development environment
 This is what you need to install locally to work on L4w.
 
 <a name="env_eclipse" />
@@ -34,28 +34,19 @@ Install these plugins:
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
 * TypeScript (com.palantir.typescript.feature.feature.group - Palantir Technologies, Inc.) from this update site: http://eclipse-update.palantir.com/eclipse-typescript/
   
-Create an empty project called "ProjectL4W", then open the Git perspective and clone this repository inside ProjectL4W: https://github.com/giovannipessiva/l4w.git
+Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
 
 <a name="env_node" />
 ## Node.js
 You will need node.js:
 https://nodejs.org/  
-and some packages:
-> `npm install express`  
-> `npm install serve-favicon`  
-> `npm install compression`  
+After installation, go to ProjectL4W folder and run this command:
+> `npm install`
 
 <a name="env_typescript" />
 ## Typescript
 After you have installed node.js, you can download the command-line Typescript compiler with npm:
 > `npm install -g typescript`
-
-<a name="env_asm" />
-## ASM.js
-If you want to modify the asm.js module, you need to install Emscripten SDK:
-http://kripken.github.io/emscripten-site/
-  
-Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
 <a name="env_heroku" />
 ## Heroku
@@ -64,9 +55,16 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
   
 Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).<br>
 <a name="flow" />
-# Build and deploy
+# :three: Build and deploy
 Here follows a description of the build & deploy process.
 <a name="flow_local" />
+
+<a name="env_asm" />
+## ASM.js
+If you want to modify the asm.js module, you need to install Emscripten SDK:
+http://kripken.github.io/emscripten-site/
+  
+Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
 ## Local build process
 <a name="flow_typescript" />
