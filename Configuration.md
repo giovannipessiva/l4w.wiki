@@ -38,6 +38,8 @@ Install these plugins:
   
 Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
 
+Open the Preferences, go to Typescript  > Compiler, and check _Compile all TypeScript files on build_.
+
 <a name="env_node" />
 ## Node.js
 You will need node.js:
