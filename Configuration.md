@@ -79,8 +79,9 @@ Be sure to include the PostgreSQL bin folder to your PATH variable.
 <a name="local">
 # :three: Run locally
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
-1. Starts the PostgreSQL DB using the shell _start_postgres.bat_
-2. Starts the application using the shell _start_node.bat_
+
+1. Starts the PostgreSQL DB using _start_postgres.bat_
+1. Starts the application using _start_node.bat_
 
 <a name="flow" />
 # :four: Build and deploy
