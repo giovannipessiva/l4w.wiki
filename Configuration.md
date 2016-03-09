@@ -63,7 +63,7 @@ http://kripken.github.io/emscripten-site/
   
 Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
-<a name="#env_pg" />
+<a name="env_pg" />
 ## PostgreSQL
 Download and install the last version of PostgreSQL:
 http://www.postgresql.org/download/
