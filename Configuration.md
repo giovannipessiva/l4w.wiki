@@ -5,6 +5,7 @@
   1. <a href="#env_typescript">TypeScript</a>
   1. <a href="#env_heroku">Heroku</a>
   1. <a href="#env_asm">ASM.js</a>
+  1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#flow">Build and deploy</a>
   1. <a href="#flow_local">Local build process</a>
     1. <a href="#flow_typescript">TypeScript</a>
@@ -61,6 +62,18 @@ If you want to modify the asm.js module, you need to install Emscripten SDK:
 http://kripken.github.io/emscripten-site/
   
 Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
+
+<a name="#env_pg" />
+## PostgreSQL
+Download and install the last version of PostgreSQL:
+http://www.postgresql.org/download/
+
+Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
+https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
+
+Depending on your configuration (installation directory and port), you could have to edit the development shells _sequelize_model_generator.bat_ and _start_postgres.bat_.
+
+Be sure to include the PostgreSQL bin folder to your PATH variable.
 
 <a name="flow" />
 # :three: Build and deploy
