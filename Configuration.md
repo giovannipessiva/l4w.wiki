@@ -6,6 +6,7 @@
   1. <a href="#env_heroku">Heroku</a>
   1. <a href="#env_asm">ASM.js</a>
   1. <a href="#env_pg">PostgreSQL</a>
+1. <a href="#local">Run locally</a>
 1. <a href="#flow">Build and deploy</a>
   1. <a href="#flow_local">Local build process</a>
     1. <a href="#flow_typescript">TypeScript</a>
@@ -23,7 +24,7 @@ L4w puts together different tools in order to achieve an automated flow that sta
 
 <a name="environment" />
 # :two: Development environment
-This is what you need to install locally to work on L4w.
+This is what you need to install locally to work on L4W. I use Windows, but everything should be replicable under Linux.
 
 <a name="env_eclipse" />
 ## Eclipse
@@ -75,8 +76,14 @@ Depending on your configuration (installation directory and port), you could hav
 
 Be sure to include the PostgreSQL bin folder to your PATH variable.
 
+<a name="local">
+# :three: Run locally
+After completing all the configuration steps, you can launch the application locally, as an Heroku app:
+1. Starts the PostgreSQL DB using the shell _start_postgres.bat_
+2. Starts the application using the shell _start_node.bat_
+
 <a name="flow" />
-# :three: Build and deploy
+# :four: Build and deploy
 Here follows a description of the build & deploy process in the local environment and server-side.
 <a name="flow_local" />
 
