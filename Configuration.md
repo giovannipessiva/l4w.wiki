@@ -2,7 +2,6 @@
 1. <a href="#environment">Developement environment</a>
   1. <a href="#env_eclipse">Eclipse</a>
   1. <a href="#env_node">Node.js</a>
-  1. <a href="#env_typescript">TypeScript</a>
   1. <a href="#env_heroku">Heroku</a>
   1. <a href="#env_asm">ASM.js</a>
   1. <a href="#env_pg">PostgreSQL</a>
@@ -46,11 +45,6 @@ You will need node.js:
 https://nodejs.org/  
 After installation, go to ProjectL4W folder and run this command:
 > `npm install`
-
-<a name="env_typescript" />
-## Typescript
-After you have installed node.js, you can download the command-line TypeScript compiler with npm:
-> `npm install -g typescript`
 
 <a name="env_heroku" />
 ## Heroku
