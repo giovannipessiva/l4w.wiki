@@ -64,6 +64,8 @@ http://kripken.github.io/emscripten-site/
   
 Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
+The build process uses an Eclipse environment variable _EMCC_HOME_, which should be defined as the path to the script _emcc.bat_ in the Emscripten installation directory (e.g.: _C:\Program Files\Emscripten\emscripten\1.35.0_ )
+
 <a name="env_pg" />
 ## PostgreSQL
 Download and install the last version of PostgreSQL:
