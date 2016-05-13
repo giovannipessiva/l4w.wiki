@@ -5,6 +5,7 @@
   1. <a href="#env_heroku">Heroku</a>
   1. <a href="#env_asm">ASM.js</a>
   1. <a href="#env_pg">PostgreSQL</a>
+1. <a href="#local">Run locally</a>
 1. <a href="#flow">Build and deploy</a>
   1. <a href="#flow_local">Local build process</a>
     1. <a href="#flow_typescript">TypeScript</a>
@@ -14,7 +15,6 @@
     1. <a href="#flow_grunt">Grunt</a>
     1. <a href="#flow_shell">Shell script</a>
   1. <a href="#flow_heroku">Heroku deploy</a>
-1. <a href="#local">Run locally</a>
     
 
 <a name="intro" />
@@ -73,6 +73,13 @@ Depending on your configuration (installation directory and port), you could hav
 
 Be sure to include the PostgreSQL bin folder to your PATH variable.
 
+<a name="local">
+# :three: Run locally
+After completing all the configuration steps, you can launch the application locally, as an Heroku app:
+
+1. Starts the PostgreSQL DB using _start_postgres.bat_
+1. Starts the application using _start_node.bat_
+
 <a name="flow" />
 # :four: Build and deploy
 Here follows a description of the build & deploy process in the local environment and server-side.
@@ -109,10 +116,3 @@ The shell script will take the local repo modifyied by Grunt, remove some files 
 ## Heroku deploy
 The Heroku app for l4w is configured to automatically deploy from the Deploy branch.
 This means that after every successful Travis build, the updated code is deployed on Heroku.
-
-<a name="local">
-# :three: Run locally
-After completing all the configuration steps, you can launch the application locally, as an Heroku app:
-
-1. Starts the PostgreSQL DB using _start_postgres.bat_
-1. Starts the application using _start_node.bat_
