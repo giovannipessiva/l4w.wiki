@@ -105,8 +105,8 @@ The build process will call a Grunt script, and then a shell script which will c
 <a name="flow_grunt" />
 ### Grunt
 Grunt will perform these tasks:
-* run TSLint, a static analysis tool for TypeScript
-* uglify the l4w.js file, producing l4w.min.js
+* Run TSLint, a static analysis tool for TypeScript
+* Uglify the l4w.js file, producing l4w.min.js
 
 <a name="flow_shell" />
 ### Shell script
