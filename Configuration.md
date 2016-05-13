@@ -28,8 +28,7 @@ This is what you need to install locally to work on L4W. I use Windows, but ever
 <a name="env_eclipse" />
 ## Eclipse
 The project on GitHub can be opened as an Eclipse project. You can use the last version of Eclipse: https://eclipse.org/downloads/  
-Choose the package for C/C++ developers, otherwise you will need this plugin:
-* C/C++ Development Tools (org.eclipse.cdt.feature.group - Eclipse CDT)
+Choose the package for C/C++ developers.
 
 Install these plugins:
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
@@ -57,10 +56,10 @@ Don't install it in path with spaces or special characters, Foreman doesn't like
 ## ASM.js
 If you want to modify the asm.js module, you need to install Emscripten SDK:
 http://kripken.github.io/emscripten-site/
-  
-Also look for LLVM (llvm4eclipsecdt) on the Eclipse marketplace.
 
 The build process uses an Eclipse environment variable _EMCC_HOME_, which should be defined as the path to the script _emcc.bat_ in the Emscripten installation directory (e.g.: _C:\Program Files\Emscripten\emscripten\1.35.0_ )
+
+Go to Properties > Builders > Emscripten > Edit, and make sure that there are no warning messages.
 
 <a name="env_pg" />
 ## PostgreSQL
