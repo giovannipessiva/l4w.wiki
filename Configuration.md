@@ -38,6 +38,8 @@ Open the Git perspective and clone the repository (https://github.com/giovannipe
 
 Open the Preferences, go to Typescript  > Compiler, and check _Compile all TypeScript files on build_.
 
+Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
+
 <a name="env_node" />
 ## Node.js
 You will need node.js:
