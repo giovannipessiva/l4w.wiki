@@ -47,6 +47,9 @@ https://nodejs.org/
 After installation, go to ProjectL4W folder and run this command:
 > `npm install`
 
+If you prefer Yarn, use the command:
+> `yarn install`
+
 <a name="env_heroku" />
 ## Heroku
 If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
