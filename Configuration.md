@@ -19,7 +19,7 @@
 # Introduction :one: <a name="intro" />
 L4w puts together different tools in order to achieve an automated flow that starts from the code on Eclipse and ends with a deployed app on Heroku; here you can find how that works.
 
-# :two: Development environment <a name="environment" />
+# Development environment :two: <a name="environment" />
 This is what you need to install locally to work on L4W. I use Windows, but everything should be replicable under Linux.
 
 ## Eclipse <a name="env_eclipse" />
