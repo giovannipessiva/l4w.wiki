@@ -1,20 +1,20 @@
 1. <a href="#intro">Introduction</a>
 1. <a href="#environment">Developement environment</a>
-  1. <a href="#env_eclipse">Eclipse</a>
-  1. <a href="#env_node">Node.js</a>
-  1. <a href="#env_heroku">Heroku</a>
-  1. <a href="#env_asm">ASM.js</a>
-  1. <a href="#env_pg">PostgreSQL</a>
+   1. <a href="#env_eclipse">Eclipse</a>
+   1. <a href="#env_node">Node.js</a>
+   1. <a href="#env_heroku">Heroku</a>
+   1. <a href="#env_asm">ASM.js</a>
+   1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#local">Run locally</a>
 1. <a href="#flow">Build and deploy</a>
-  1. <a href="#flow_local">Local build process</a>
-    1. <a href="#flow_typescript">TypeScript</a>
-    1. <a href="#flow_emstripten">Emscripten</a>
-  1. <a href="#flow_remote">Remote build process</a>
-    1. <a href="#flow_travis">Travis</a>
-    1. <a href="#flow_grunt">Grunt</a>
-    1. <a href="#flow_shell">Shell script</a>
-  1. <a href="#flow_heroku">Heroku deploy</a>
+   1. <a href="#flow_local">Local build process</a>
+      1. <a href="#flow_typescript">TypeScript</a>
+      1. <a href="#flow_emstripten">Emscripten</a>
+   1. <a href="#flow_remote">Remote build process</a>
+      1. <a href="#flow_travis">Travis</a>
+      1. <a href="#flow_grunt">Grunt</a>
+      1. <a href="#flow_shell">Shell script</a>
+   1. <a href="#flow_heroku">Heroku deploy</a>
     
 
 <a name="intro" />
