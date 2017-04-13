@@ -8,5 +8,6 @@ Test commands:
 * F2: show/hide grid
 * F3: show/hide cell numbers
 * F4: show/hide focus point
-* F4: show/hide map blocks
+* F5: show/hide map blocks
+* F6: enable/disable antialiasing
 * WASD: move focus point
