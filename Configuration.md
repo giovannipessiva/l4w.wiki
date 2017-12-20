@@ -15,7 +15,7 @@
       1. <a href="#flow_shell">Shell script</a>
    1. <a href="#flow_heroku">Heroku deploy</a>
 
-# Development environment 1️⃣ : <a name="environment" />
+# Development environment :one: : <a name="environment" />
 Local configuration for developing L4W. I use Windows, but this should work on Linux too.
 
 ## Eclipse <a name="env_eclipse" />
@@ -72,7 +72,7 @@ After completing all the configuration steps, you can launch the application loc
 1. Starts the PostgreSQL DB using _start_postgres.bat_
 1. Starts the application using _start_node.bat_
 
-# Build and deploy 3️⃣  <a name="flow" />
+# Build and deploy :three:  <a name="flow" />
 Here follows a description of the build & deploy process in the local environment and server-side.
 
 ## Local build process <a name="flow_local" />
