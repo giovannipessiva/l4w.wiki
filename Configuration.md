@@ -5,7 +5,7 @@
    1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#local">Run locally</a>
 
-# Development environment :one: <a name="environment" />
+# Development environment <a name="environment" />
 Local configuration for L4W development. I use Windows, but this should work on Linux too.
 For every tool, you can use the last version.
 
@@ -39,7 +39,7 @@ Depending on your configuration (installation directory, port, root password), y
 Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
 https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
 
-# Run locally :two: <a name="local">
+# Run locally <a name="local">
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
 
 1. Starts the PostgreSQL DB using _start_postgres.bat_
