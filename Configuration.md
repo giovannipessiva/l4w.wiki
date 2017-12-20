@@ -44,6 +44,3 @@ After completing all the configuration steps, you can launch the application loc
 
 1. Starts the PostgreSQL DB using _start_postgres.bat_
 1. Starts the application using _start_node.bat_
-
-# Build and deploy :three:  <a name="flow" />
-Here follows a description of the build & deploy process in the local environment and server-side.
