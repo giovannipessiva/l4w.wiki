@@ -33,6 +33,7 @@ Check the filter applied to the Project Explorer view, and customize it so that 
 
 ## Node.js <a name="env_node" />
 You will need node.js: https://nodejs.org
+
 After installation, go to ProjectL4W folder and run:
 > `npm install`
 
