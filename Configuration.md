@@ -36,8 +36,11 @@ Install PostgreSQL: http://www.postgresql.org/download/
 
 Depending on your configuration (installation directory, port, root password), you could have to edit the development shells _sequelize_model_generator.bat_ and _start_postgres.bat_.
 
-Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
-https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
+To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/server/config/setRemoteConnectionConfig.bat_example.txt
+
+You should put Production connection settings in a file "/server/config/setRemoteConnectionConfig.bat".
+
+Then you can use this script to migrate Production DB to local environment.
 
 # Run locally <a name="local">
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
