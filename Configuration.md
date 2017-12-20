@@ -1,4 +1,3 @@
-1. <a href="#intro">Introduction</a>
 1. <a href="#environment">Developement environment</a>
    1. <a href="#env_eclipse">Eclipse</a>
    1. <a href="#env_node">Node.js</a>
@@ -16,15 +15,12 @@
       1. <a href="#flow_shell">Shell script</a>
    1. <a href="#flow_heroku">Heroku deploy</a>
 
-# Introduction :one: <a name="intro" />
-L4w puts together different tools in order to achieve an automated flow that starts from the code on Eclipse and ends with a deployed app on Heroku; here you can find how that works.
-
-# Development environment :two: <a name="environment" />
-This is what you need to install locally to work on L4W. I use Windows, but everything should be replicable under Linux.
+# Development environment 1️⃣ : <a name="environment" />
+Local configuration for developing L4W. I use Windows, but this should work on Linux too.
 
 ## Eclipse <a name="env_eclipse" />
-The project on GitHub can be opened as an Eclipse project. You can use the last version of Eclipse: https://eclipse.org/downloads/  
-Choose the package for C/C++ developers.
+The project can be opened as an Eclipse project. Use the last version: https://eclipse.org/downloads/eclipse-packages/  
+If in doubt, choose "Eclipse IDE for Javascript and Web Developers".
 
 Install these plugins:
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
@@ -70,13 +66,13 @@ Depending on your configuration (installation directory and port), you could hav
 
 Be sure to include the PostgreSQL bin folder to your PATH variable.
 
-# Run locally :three: <a name="local">
+# Run locally :two: <a name="local">
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
 
 1. Starts the PostgreSQL DB using _start_postgres.bat_
 1. Starts the application using _start_node.bat_
 
-# Build and deploy :four: <a name="flow" />
+# Build and deploy 3️⃣  <a name="flow" />
 Here follows a description of the build & deploy process in the local environment and server-side.
 
 ## Local build process <a name="flow_local" />
