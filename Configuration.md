@@ -37,14 +37,10 @@ After installation, go to ProjectL4W folder and run:
 > `npm install`
 
 ## Heroku <a name="env_heroku" />
-If you want to test the application locally as an Heroku Node App, you should install the Heroku client:
-https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
-  
-Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).<br>
+Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
 ## PostgreSQL <a name="env_pg" />
-Download and install the last version of PostgreSQL:
-http://www.postgresql.org/download/
+Install PostgreSQL: http://www.postgresql.org/download/
 
 Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
 https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
