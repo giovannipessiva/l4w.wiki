@@ -1,4 +1,4 @@
-* [Wiki home](https://github.com/giovannipessiva/l4w/wiki/Wiki-home)
+* [Wiki home](https://github.com/giovannipessiva/l4w/wiki/Home)
 * [About L4W](https://github.com/giovannipessiva/l4w/wiki/About-L4W)
 * [Editors](https://github.com/giovannipessiva/l4w/wiki/Editors)
 * [Configuration](https://github.com/giovannipessiva/l4w/wiki/Configuration)
