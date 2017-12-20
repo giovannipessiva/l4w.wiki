@@ -43,6 +43,10 @@ Install the Heroku client, for testing the application as an Heroku Node App: ht
 ## PostgreSQL <a name="env_pg" />
 Install PostgreSQL: http://www.postgresql.org/download/
 
+Root password: postgres
+Port: 5432
+Locale: Italian, Italy
+
 Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
 https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
 
