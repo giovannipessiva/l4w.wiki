@@ -40,7 +40,7 @@ To initialize the DB, check out this file: https://github.com/giovannipessiva/l4
 
 You should put Production connection settings in a file "/server/config/setRemoteConnectionConfig.bat".
 
-Then you can use this script to migrate Production DB to local environment.
+Then you can use this script _database_migration.bat_ to migrate Production DB to local environment.
 
 # Run locally <a name="local">
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
