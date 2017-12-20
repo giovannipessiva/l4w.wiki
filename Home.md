@@ -1,10 +1,10 @@
-L4W is a game creation platform based on web technologies.  
-It follows this prototype: <http://rpt.altervista.org/progetti/l4w-prototype/> but it is being built from scratch with a different approach, in order to get better maintainability.
+Use the mouse to move the hero.
 
-### Client side dependencies:
-* [jQuery](https://jquery.com/)
-* [jsTree](https://www.jstree.com/)
-* [RequireJS](http://requirejs.org/)
-
-### Server side dependencies:
-https://github.com/giovannipessiva/l4w/blob/master/package.json
+Test commands:
+* F1: show/hide FPS
+* F2: show/hide grid & map blocks
+* F3: show/hide cell numbers
+* F4: show/hide focus point
+* F5: show/hide map blocks
+* F6: enable/disable antialiasing
+* WASD: move focus point
