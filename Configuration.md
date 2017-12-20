@@ -42,10 +42,9 @@ Install the Heroku client, for testing the application as an Heroku Node App: ht
 
 ## PostgreSQL <a name="env_pg" />
 Install PostgreSQL: http://www.postgresql.org/download/
-
-Root password: postgres
-Port: 5432
-Locale: Italian, Italy
+* Root password: _postgres_
+* Port: _5432_
+* Locale: _Italian, Italy_
 
 Launch this script to initialize the DB, using pgAdmin3 (the included PostgreSQL client):
 https://github.com/giovannipessiva/l4w/blob/master/server/config/initializeDBLocal.sql
@@ -89,3 +88,6 @@ The shell script will take the local repo modifyied by Grunt, remove some files 
 ## Heroku deploy <a name="flow_heroku" />
 The Heroku app for l4w is configured to automatically deploy from the Deploy branch.
 This means that after every successful Travis build, the updated code is deployed on Heroku.
+***
+
+***
