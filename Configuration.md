@@ -2,7 +2,6 @@
    1. <a href="#env_eclipse">Eclipse</a>
    1. <a href="#env_node">Node.js</a>
    1. <a href="#env_heroku">Heroku</a>
-   1. <a href="#env_asm">ASM.js</a>
    1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#local">Run locally</a>
 1. <a href="#flow">Build and deploy</a>
@@ -15,12 +14,12 @@
       1. <a href="#flow_shell">Shell script</a>
    1. <a href="#flow_heroku">Heroku deploy</a>
 
-# Development environment :one: : <a name="environment" />
-Local configuration for developing L4W. I use Windows, but this should work on Linux too.
+# Development environment :one: <a name="environment" />
+Local configuration for L4W development. I use Windows, but this should work on Linux too.
+For every tool, you can use the last version.
 
 ## Eclipse <a name="env_eclipse" />
-The project can be opened as an Eclipse project. Use the last version: https://eclipse.org/downloads/eclipse-packages/  
-If in doubt, choose "Eclipse IDE for Javascript and Web Developers".
+The project can be opened as an Eclipse project: https://eclipse.org/downloads/eclipse-packages/  
 
 Install these plugins:
 * JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
@@ -28,32 +27,20 @@ Install these plugins:
   
 Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
 
-Open the Preferences, go to Typescript  > Compiler, and check _Compile all TypeScript files on build_.
+Open the Preferences, go to Typescript  > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
 
 Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
 
 ## Node.js <a name="env_node" />
-You will need node.js:
-https://nodejs.org/  
-After installation, go to ProjectL4W folder and run this command:
+You will need node.js: https://nodejs.org
+After installation, go to ProjectL4W folder and run:
 > `npm install`
 
-If you prefer Yarn, use the command:
-> `yarn install`
-
 ## Heroku <a name="env_heroku" />
-If you want to test the application locally as an Heroku Node App using Foreman, you should install the Heroku client:
+If you want to test the application locally as an Heroku Node App, you should install the Heroku client:
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
   
 Don't install it in path with spaces or special characters, Foreman doesn't like it (e.g. _C:\Program Files (x86)\Heroku\_ is NOT ok).<br>
-
-## ASM.js <a name="env_asm" />
-If you want to modify the asm.js module, you need to install Emscripten SDK:
-http://kripken.github.io/emscripten-site/
-
-The build process uses an Eclipse environment variable _EMCC_HOME_, which should be defined as the path to the script _emcc.bat_ in the Emscripten installation directory (e.g.: _C:\Program Files\Emscripten\emscripten\1.35.0_ )
-
-Go to Properties > Builders > Emscripten > Edit, and make sure that there are no warning messages.
 
 ## PostgreSQL <a name="env_pg" />
 Download and install the last version of PostgreSQL:
