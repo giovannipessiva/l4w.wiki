@@ -37,7 +37,8 @@ Install PostgreSQL: http://www.postgresql.org/download/
 Depending on your configuration (installation directory, port, root password), you could have to edit the development shells _sequelize_model_generator.bat_ and _start_postgres.bat_. For shells automatic authentication, you must configure the pgpass file:
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
-https://www.postgresql.org/docs/10/static/libpq-pgpass.html
+
+See: https://www.postgresql.org/docs/10/static/libpq-pgpass.html
 
 To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/server/config/setRemoteConnectionConfig.bat_example.txt
 
