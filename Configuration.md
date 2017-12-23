@@ -32,11 +32,12 @@ After installation, go to ProjectL4W folder and run:
 Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
 ## PostgreSQL <a name="env_pg" />
-Install PostgreSQL, and create a new database called "l4w": http://www.postgresql.org/download/
+Install PostgreSQL: http://www.postgresql.org/download/
 
 Depending on your configuration (installation directory, port, root password), you could have to edit the development shells _sequelize_model_generator.bat_ and _start_postgres.bat_. For shells automatic authentication, you must configure the pgpass file:
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
+https://www.postgresql.org/docs/10/static/libpq-pgpass.html
 
 To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/server/config/setRemoteConnectionConfig.bat_example.txt
 
