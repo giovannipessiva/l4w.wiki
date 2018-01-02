@@ -28,6 +28,10 @@ You will need node.js: https://nodejs.org
 After installation, go to ProjectL4W folder and run:
 > `npm install`
 
+There are a couple of modules which should be globally available:
+> `npm install -g typescript`
+> `npm install -g sequelize-auto`
+
 ## Heroku <a name="env_heroku" />
 Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
