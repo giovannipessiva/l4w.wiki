@@ -30,6 +30,7 @@ After installation, go to ProjectL4W folder and run:
 
 There are a couple of modules which should be globally available:
 > `npm install -g typescript`
+
 > `npm install -g sequelize-auto`
 
 ## Heroku <a name="env_heroku" />
