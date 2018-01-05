@@ -1,6 +1,6 @@
 1. <a href="#environment">Developement environment</a>
-   1. <a href="#env_eclipse">Eclipse</a>
    1. <a href="#env_node">Node.js</a>
+   1. <a href="#env_eclipse">Eclipse</a>
    1. <a href="#env_heroku">Heroku</a>
    1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#local">Run locally</a>
@@ -8,19 +8,6 @@
 # Development environment <a name="environment" />
 Local configuration for L4W development. I use Windows, but this should work on Linux too.
 For every tool, you can use the last version.
-
-## Eclipse <a name="env_eclipse" />
-The project can be opened as an Eclipse project: https://eclipse.org/downloads/eclipse-packages/  
-
-Install these plugins:
-* JavaScript Development Tools (org.eclipse.wst.jsdt.feature.feature.group - Eclipse Web Tools Platform)
-* TypeScript (com.palantir.typescript.feature.feature.group - Palantir Technologies, Inc.) from this update site: http://eclipse-update.palantir.com/eclipse-typescript/
-  
-Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
-
-Open the Preferences, go to Typescript  > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
-
-Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
 
 ## Node.js <a name="env_node" />
 You will need node.js: https://nodejs.org
@@ -32,6 +19,23 @@ There are a couple of modules which should be globally available:
 > `npm install -g typescript`
 
 > `npm install -g sequelize-auto`
+
+## Eclipse <a name="env_eclipse" />
+The project can be opened as an Eclipse project. Dowload Eclipse ("Eclipse IDE for JavaScript and Web Developers" package) from here: https://eclipse.org/downloads/eclipse-packages/  
+
+You need a TypeScript plugin:
+* Clone or download this repository: https://github.com/Rouche/eclipse-typescript
+* Launch these commands from the _eclipse-typescript_ folder:
+* * `npm install`
+* * `grunt`
+* * `mvn package`
+* Install the generated zip in Eclipse (Help > Install New Software... > Add... > Archive...)
+  
+Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
+
+Open the Preferences, go to Typescript  > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
+
+Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
 
 ## Heroku <a name="env_heroku" />
 Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
