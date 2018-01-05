@@ -26,9 +26,9 @@ The project can be opened as an Eclipse project. Dowload Eclipse ("Eclipse IDE f
 You need a TypeScript plugin:
 * Clone or download this repository: https://github.com/Rouche/eclipse-typescript
 * Launch these commands from the _eclipse-typescript_ folder:
-* * `npm install`
-* * `grunt`
-* * `mvn package`
+  * `npm install`
+  * `grunt`
+  * `mvn package`
 * Install the generated zip in Eclipse (Help > Install New Software... > Add... > Archive...)
   
 Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
