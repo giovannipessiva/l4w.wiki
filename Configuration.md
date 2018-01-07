@@ -35,7 +35,7 @@ Open the Git perspective and clone the repository (https://github.com/giovannipe
 
 Open the Preferences, go to Typescript > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
 
-Then go to General > Workspace, and set Text file encoding to Other: UTF-8
+Then go to General > Workspace, and set _Text file encoding_ to Other: UTF-8
 
 Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
 
