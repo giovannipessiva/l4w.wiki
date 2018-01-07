@@ -33,7 +33,9 @@ You need a TypeScript plugin:
   
 Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
 
-Open the Preferences, go to Typescript  > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
+Open the Preferences, go to Typescript > Compiler, then check _Compile all TypeScript files on build_, and select ES6 as _ECMAScript target version_.
+
+Then go to General > Workspace, and set Text file encoding to Other: UTF-8
 
 Check the filter applied to the Project Explorer view, and customize it so that it does not hide .* resources (files such as .env and .travis.yml are relevant).
 
