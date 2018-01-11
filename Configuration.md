@@ -24,11 +24,11 @@ There are a couple of modules which should be globally available:
 The project can be opened as an Eclipse project. Dowload Eclipse ("Eclipse IDE for JavaScript and Web Developers" package) from here: https://eclipse.org/downloads/eclipse-packages/  
 
 You need a TypeScript plugin:
-* Clone or download this repository: https://github.com/Rouche/eclipse-typescript
+* Clone this repository: https://github.com/Rouche/eclipse-typescript
 * Launch these commands from the _eclipse-typescript_ folder:
   * `npm install`
-  * `grunt`
-  * `mvn package`
+  * `grunt` (need `npm install -g grunt`)
+  * `mvn package` (need https://maven.apache.org/download.cgi)
 * Install the generated zip in Eclipse (Help > Install New Software... > Add... > Archive...)
   
 Open the Git perspective and clone the repository (https://github.com/giovannipessiva/l4w.git) in a new folder "ProjectL4W" inside the workspace; then import the project (Import > General > Existing Projects into Workspace). 
