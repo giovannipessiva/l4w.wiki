@@ -6,7 +6,8 @@
 1. <a href="#local">Run locally</a>
 
 # Development environment <a name="environment" />
-Local configuration for L4W development. I use Windows, but this should work on Linux too.
+Local configuration for L4W development.
+I use Windows, but this should work on Linux too.
 For every tool, you can use the last version.
 
 ## Node.js <a name="env_node" />
