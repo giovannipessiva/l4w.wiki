@@ -45,7 +45,7 @@ See: https://www.postgresql.org/docs/10/static/libpq-pgpass.html
 
 To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/server/config/setRemoteConnectionConfig.bat_example.txt
 
-You should put Production connection settings in a file "/server/config/setRemoteConnectionConfig.bat".
+You should put Production connection settings in a file "/server/setRemoteConnectionConfig.bat".
 
 Then you can use this script _database_migration.bat_ to migrate Production DB to local environment.
 
