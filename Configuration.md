@@ -1,6 +1,6 @@
 1. <a href="#environment">Development setup</a>
    1. <a href="#env_dev">Local project</a>
-   1. <a href="#env_vscode">IDE</a>
+   1. <a href="#env_ide">IDE</a>
    1. <a href="#env_node">Node.js</a>
    1. <a href="#env_heroku">Heroku</a>
    1. <a href="#env_pg">PostgreSQL</a>

@@ -11,9 +11,9 @@ Here follows a description of the build & deploy process in the local environmen
 # Local build process <a name="flow_local" />
 
 ## TypeScript <a name="flow_typescript" />
-IDE will use the top level tsconfig file, which will not produce startable code, and must only used for errore highlighting in the editor.
+IDEs will use the top level tsconfig file, which will not produce startable code, and must only used for errors highlighting in the editor and such.
 
-The distributable code is produced by the Grunt build, which must be launched before testing, and use more advanced tsconfig files.
+The distributable code is produced by the Grunt build, which must be launched before testing and use more advanced tsconfig files.
 The Grunt build is configured so that TypeScript files are  compiled into:
 - A single minified file (.js) for client-side code
 - Many ES6 modules (.mjs) for server-side code
@@ -33,7 +33,7 @@ Grunt will perform these tasks:
 - Uglify the client-side file, producing l4w-client.min.js
 
 ## Shell script <a name="flow_shell" />
-The shell script will take the local repo modifyied by Grunt, remove some files and folders which are useless for the deployed app, and push everything to the Deploy branch of the GH repo.
+The shell script will take the local repo modified by Grunt, remove some files and folders which are useless for the deployed app, and push everything to the Deploy branch of the GH repo.
 
 # Heroku deploy <a name="flow_heroku" />
 The Heroku app for l4w is configured to automatically deploy from the Deploy branch.
