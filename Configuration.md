@@ -1,17 +1,16 @@
-1. <a href="#environment">Developement environment</a>
-   1. <a href="#env_locproj">Local projects</a>
+1. <a href="#environment">Development setup</a>
+   1. <a href="#env_dev">Local project</a>
    1. <a href="#env_vscode">IDE</a>
    1. <a href="#env_node">Node.js</a>
    1. <a href="#env_heroku">Heroku</a>
    1. <a href="#env_pg">PostgreSQL</a>
 1. <a href="#local">Run locally</a>
 
-# Development environment <a name="environment" />
-Local configuration for L4W development.
-I use Windows, but this should work on Linux and iOS too.
+# Development setup <a name="environment" />
+This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too.
 For every tool, you can use the last version.
 
-## Local projects <a name="env_locproj" />
+## Local project <a name="env_dev" />
 The git repository can be cloned locally using this command:
 > `git clone https://github.com/giovannipessiva/l4w.git`
 
