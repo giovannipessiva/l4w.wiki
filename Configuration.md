@@ -43,7 +43,7 @@ Depending on your configuration (installation directory, port, root password), y
 
 See: https://www.postgresql.org/docs/10/static/libpq-pgpass.html
 
-To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/database/config/setRemoteConnectionConfig.bat_example.txt
+To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/database/setRemoteConnectionConfig.bat_example.txt
 
 You should put Production connection settings in a file "/server/setRemoteConnectionConfig.bat".
 
