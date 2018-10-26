@@ -14,7 +14,7 @@ Here follows a description of the build & deploy process in the local environmen
 IDEs will use the top level tsconfig file, which will not produce startable code, and must only used for errors highlighting in the editor and such.
 
 The distributable code is produced by the Grunt build, which must be launched before testing and use more advanced tsconfig files.
-The Grunt build is configured so that TypeScript files are  compiled into:
+The Grunt build is configured so that TypeScript files are compiled into:
 - A single minified file (.js) for client-side code
 - Many ES6 modules (.mjs) for server-side code
 
@@ -27,10 +27,11 @@ The build process will call the Grunt script, and then a shell script which will
 ## Grunt <a name="flow_grunt" />
 Grunt will perform these tasks:
 - Run TSLint, a static analysis tool for TypeScript
-- Run TSC, the TypeScript compiler, producing l4w-client.js for the client and many .js files for the server
+- Run TSC, the TypeScript compiler, producing many .js files for the server
 - Rename the server-side files, changing extensions from .js to .mjs
-- Run Babel, in order to convert the client-side file to ES5, producing l4w-client.es5.js
-- Uglify the client-side file, producing l4w-client.min.js
+- Run WebPack, for compiling the client into a dedicated js for every page (Game, Mapper, Tilesetter, Tester) with a source map
+- Run Babel, in order to convert the client-side files to ES5, producing l4w-*.es5.js
+- Uglify the client-side file, producing l4w-*.min.js
 
 ## Shell script <a name="flow_shell" />
 The shell script will take the local repo modified by Grunt, remove some files and folders which are useless for the deployed app, and push everything to the Deploy branch of the GH repo.
