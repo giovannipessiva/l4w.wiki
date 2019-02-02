@@ -7,7 +7,7 @@
 1. <a href="#local">Run locally</a>
 
 # Development setup <a name="environment" />
-This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too (bat scripts works only with Windows's cmd though).
+This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too (bat scripts work only with Windows's cmd though).
 For every tool, you can use the last version.
 
 ## Local project <a name="env_dev" />
