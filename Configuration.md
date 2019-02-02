@@ -43,7 +43,7 @@ Install the Heroku client, for testing the application as an Heroku Node App: ht
 ## PostgreSQL <a name="env_pg" />
 Install PostgreSQL: http://www.postgresql.org/download/
 
-Put local configuration (port, root user and password) in the config shell _setLocalConnectionConfig.bat_. For shells automatic authentication, you must configure the pgpass file:
+Put local configuration (port, root user and password) in the config shell _setLocalConnectionConfig.bat_, and in the .env file. For shells automatic authentication, you must configure the pgpass file:
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
 
