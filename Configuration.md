@@ -41,7 +41,7 @@ Put your configuration (port, root user and password) in the config shell _setLo
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
 
-See: https://www.postgresql.org/docs/10/static/libpq-pgpass.html
+See: https://www.postgresql.org/docs/11/libpq-pgpass.html
 
 To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/database/setRemoteConnectionConfig.bat_example.txt
 
