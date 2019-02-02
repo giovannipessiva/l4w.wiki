@@ -7,7 +7,7 @@
 1. <a href="#local">Run locally</a>
 
 # Development setup <a name="environment" />
-This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too.
+This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too (bat scripts works only with Windows's cmd though).
 For every tool, you can use the last version.
 
 ## Local project <a name="env_dev" />
@@ -42,17 +42,14 @@ Install the Heroku client, for testing the application as an Heroku Node App: ht
 ## PostgreSQL <a name="env_pg" />
 Install PostgreSQL: http://www.postgresql.org/download/
 
-Put your configuration (port, root user and password) in the config shell _setLocalConnectionConfig.bat_. For shells automatic authentication, you must configure the pgpass file:
+Put local configuration (port, root user and password) in the config shell _setLocalConnectionConfig.bat_. For shells automatic authentication, you must configure the pgpass file:
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
 
 See: https://www.postgresql.org/docs/11/libpq-pgpass.html
 
-To initialize the DB, check out this file: https://github.com/giovannipessiva/l4w/blob/master/database/setRemoteConnectionConfig.bat_example.txt
-
-You should put Production connection settings in a file "/server/setRemoteConnectionConfig.bat".
-
-Then you can use this script _database_migration.bat_ to migrate Production DB to local environment.
+Put Production connection config in file: "/server/setRemoteConnectionConfig.bat" (copying _example file).
+Then you can use _database_creation.bat_ to create and initialize your local DB.
 
 # Run locally <a name="local">
 After completing all the configuration steps, you can launch the application locally, as an Heroku app:
