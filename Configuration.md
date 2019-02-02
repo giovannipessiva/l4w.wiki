@@ -37,7 +37,7 @@ Install the Heroku client, for testing the application as an Heroku Node App: ht
 ## PostgreSQL <a name="env_pg" />
 Install PostgreSQL: http://www.postgresql.org/download/
 
-Depending on your configuration (installation directory, port, root password), you could have to edit the development shells _sequelize_model_generator.bat_ and _start_postgres.bat_. For shells automatic authentication, you must configure the pgpass file:
+Depending on your configuration (installation directory, port, root password), you could have to edit the config shell _setLocalConnectionConfig.bat_. For shells automatic authentication, you must configure the pgpass file:
 * Windows: _%APPDATA%\postgresql\pgpass.conf_
 * Linux: _~\.pgpass_
 
