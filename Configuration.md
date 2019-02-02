@@ -15,8 +15,8 @@ The git repository can be cloned locally using this command:
 > `git clone https://github.com/giovannipessiva/l4w.git`
 
 Set your git credentials with:
-* git config --global user.name <user>
-* git config --global user.email <mail>
+> `git config --global user.name <user>`
+> `git config --global user.email <mail>`
 
 Git credentials can be cached, in order to avoid prompts while committing from the editor: 
 https://help.github.com/articles/caching-your-github-password-in-git/
