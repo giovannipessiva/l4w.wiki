@@ -13,10 +13,10 @@ Here follows a description of the build & deploy process in the local environmen
 ## TypeScript <a name="flow_typescript" />
 IDEs will use the top level tsconfig file, which will not produce runnable code, and must only be used for errors highlighting in the editor and such.
 
-The distributable code is produced by the Grunt build, which must be launched before testing and use more advanced tsconfig files.
-The Grunt build is configured so that TypeScript files are compiled into:
-- A single minified file (.js) for client-side code
-- Many ES6 modules (.mjs) for server-side code
+The runnable code is produced by the Grunt build, which must be launched before testing and use more advanced tsconfig files.
+The Grunt build is configured so that TypeScript files are compiled as:
+- Many minified scripts for client-side code (/client/dist/*.js)
+- Many ES6 modules for server-side code (/server/dist/*.mjs)
 
 Three different Grunt build tasks are available:
 - l4w-build-pipeline (default, buildsboth server and client)
