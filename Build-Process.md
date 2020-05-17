@@ -17,9 +17,9 @@ The Grunt build is configured so that TypeScript files are compiled as:
 - Many ES6 modules for server-side code (/server/dist/*.mjs)
 
 Three different Grunt build tasks are available:
-- l4w-build-pipeline (default, builds both server and client)
-- l4w-build-client (faster, builds only the client)
-- l4w-build-server (faster, builds only the server
+- l4w-build-pipeline (default, builds both server and client, with production mode)
+- l4w-build-client (faster, builds only the client, with development mode)
+- l4w-build-server (faster, builds only the server, with development mode)
 
 # Remote build process <a name="flow_remote" />
 
