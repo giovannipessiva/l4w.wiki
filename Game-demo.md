@@ -1,4 +1,6 @@
-Use the mouse to move the hero.
+<http://l4w.herokuapp.com/>
+
+Use the mouse (or touch on mobile devices) to make the hero move on the map and interact with the world.
 
 Test commands:
 * F1: show/hide FPS
