@@ -9,4 +9,4 @@ Test commands:
 * WASD: move focus point
 
 
-Pathfinding test page: https://l4w.herokuapp.com/test
+Features test page: https://l4w.herokuapp.com/test
