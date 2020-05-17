@@ -1,30 +1,19 @@
-1. <a href="#environment">Development setup</a>
+Here is what you should do if you want do modify the source code or the game data.
+
+1. <a href="#environment">Setup</a>
    1. <a href="#env_dev">Local project</a>
-   1. <a href="#env_ide">IDE</a>
    1. <a href="#env_node">Node.js</a>
    1. <a href="#env_heroku">Heroku</a>
-   1. <a href="#env_pg">PostgreSQL</a>
-1. <a href="#local">Run locally</a>
+   1. <a href="#env_pg">PostgreSQL (optional)</a>
+1. <a href="#local">Run</a>
 
-# Development setup <a name="environment" />
-This is the local configuration for L4W development; I use Windows, but this should work on Linux and iOS too (bat scripts work only with Windows's cmd though).
-
-For every tool, you can use the last version.
+# Setup <a name="environment" />
 
 ## Local project <a name="env_dev" />
 The git repository can be cloned locally using this command:
 > `git clone https://github.com/giovannipessiva/l4w.git`
 
-Set your git credentials with:
-> `git config --global user.name <user>`
-
-> `git config --global user.email <mail>`
-
-Git credentials can be cached, in order to avoid prompts while committing from the editor: 
-https://help.github.com/articles/caching-your-github-password-in-git/
-
-## IDE <a name="env_ide" />
-The recommended IDE is Visual Studio Code (aka VS Code): https://code.visualstudio.com/
+Rename the ".env_example" file to just ".env"; its values can be customized, but for common use cases it should not be necessary.
 
 ## Node.js <a name="env_node" />
 Download and install node.js: https://nodejs.org
@@ -40,7 +29,9 @@ There are a couple of modules which should be globally available:
 ## Heroku <a name="env_heroku" />
 Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
-## PostgreSQL <a name="env_pg" />
+## PostgreSQL (optional) <a name="env_pg" />
+**This is only required if you want to use user authentication; by default it is disabled (see .env file)**
+
 Install PostgreSQL: http://www.postgresql.org/download/
 
 Put local configuration (port, root user and password) in the config shell _setLocalConnectionConfig.bat_, and in the .env file. For shells automatic authentication, you must configure the pgpass file:
@@ -52,12 +43,13 @@ See: https://www.postgresql.org/docs/11/libpq-pgpass.html
 Put Production connection config in file: "/server/setRemoteConnectionConfig.bat" (copying _example file).
 Then you can use _database_creation.bat_ to create and initialize your local DB.
 
-# Run locally <a name="local">
-After completing all the configuration steps, you can launch the application locally, as an Heroku app:
+# Run <a name="local">
+After completing all the configuration steps, you can launch the application locally, as an Heroku app.
 
-1. Starts the PostgreSQL DB using _start_postgres.bat_
+If you use Windows, you can use these bat scripts with cmd:
+1. Starts the PostgreSQL DB using _start_postgres.bat_ (optional)
 1. Starts the application using _start_node.bat_
 
-You should then be able to connect to: http://localhost:5000
+You should then be able to connect to: https://localhost:5000
 
 In Chrome you can also use Node.js debug.
