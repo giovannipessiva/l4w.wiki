@@ -1,4 +1,4 @@
-Here is what you should do if you want do modify the source code or the game data.
+Here is what you should do if you want do modify the source code or the game data. Beware, this is a personal side-project, I cannot recommend using it for your projects :wink:
 
 1. <a href="#environment">Setup</a>
    1. <a href="#env_dev">Local project</a>
