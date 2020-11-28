@@ -4,6 +4,7 @@ These are the configuration variables set on the Heroku app:
 * HEROKU_POSTGRESQL_BLACK_URL: same as DATABASE_URL, but this variable is not used from the application (it is probably safe to delete it)
 * FACEBOOK_SECRET: secret for the Facebook social login
 * GITHUB_TOKEN: secret for the connection to GitHub API, used by the feedback form
+* RECAPTCHA_SECRET: secret for reCAPTCHA
 * ERROR_PAGE_URL: _//rpt.altervista.org/progetti/l4w/l4w-error.html_
 * MAINTENANCE_PAGE_URL: _//rpt.altervista.org/progetti/l4w/l4w-maintenance.html_
 * SESSION_SECRET: random string, if this changes then existing sessions get invalidated
