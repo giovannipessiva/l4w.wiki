@@ -29,7 +29,7 @@ The build process will call the Grunt script, and then a shell script which will
 
 ## Grunt <a name="flow_grunt" />
 Grunt will perform these tasks:
-- Run TSLint, a static analysis tool for TypeScript
+- Run ESLint, a static analysis tool for code quality
 - Run TSC, the TypeScript compiler, producing many .js files for the server
 - Rename the server-side files, changing extensions from .js to .mjs
 - Run WebPack, for compiling the client into a dedicated js for every page (Game, Mapper, Tilesetter, Tester) with a source map
