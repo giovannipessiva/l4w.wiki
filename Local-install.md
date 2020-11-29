@@ -1,12 +1,5 @@
 Here is what you should do if you want do modify the source code or the game data. Beware, this is a personal side-project, I cannot recommend using it for your projects :wink:
 
-1. <a href="#environment">Setup</a>
-   1. <a href="#env_dev">Local project</a>
-   1. <a href="#env_node">Node.js</a>
-   1. <a href="#env_heroku">Heroku</a>
-   1. <a href="#env_pg">PostgreSQL (optional)</a>
-1. <a href="#local">Run</a>
-
 # Setup <a name="environment" />
 
 ## Local project <a name="env_dev" />
@@ -21,16 +14,6 @@ Enter the l4w folder, install the dependencies and build the application (requir
 `npm install`
 
 `npm run build`
-
-
-There are a couple of modules which should be globally available:
-
-`npm install -g typescript`
-
-`npm install -g sequelize-auto`
-
-## Heroku <a name="env_heroku" />
-Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
 ## PostgreSQL (optional) <a name="env_pg" />
 **This is only required if you want to use user authentication; by default it is disabled (see .env file)**
