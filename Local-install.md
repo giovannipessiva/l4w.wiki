@@ -10,21 +10,24 @@ Here is what you should do if you want do modify the source code or the game dat
 # Setup <a name="environment" />
 
 ## Local project <a name="env_dev" />
-The git repository can be cloned locally using this command:
+Create a local copy of the git repository (requires (git)[https://git-scm.com/downloads]):
 > `git clone https://github.com/giovannipessiva/l4w.git`
 
-Rename the ".env_example" file to just ".env"; its values can be customized, but for common use cases it should not be necessary.
+You can rename the ".env_example" file to just ".env" if you need to customize environment variables; for basic usage it should not be necessary.
 
 ## Node.js <a name="env_node" />
-Download and install node.js: https://nodejs.org
+Enter the l4w folder, install the dependencies and build the application (requires (npm/Node.js)[https://nodejs.org/it/download/]):
 
-After installation, go to ProjectL4W folder and run:
-> `npm install`
+`npm install`
+
+`npm build`
+
 
 There are a couple of modules which should be globally available:
-> `npm install -g typescript`
 
-> `npm install -g sequelize-auto`
+`npm install -g typescript`
+
+`npm install -g sequelize-auto`
 
 ## Heroku <a name="env_heroku" />
 Install the Heroku client, for testing the application as an Heroku Node App: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
@@ -44,7 +47,9 @@ Put Production connection config in file: "/server/setRemoteConnectionConfig.bat
 Then you can use _database_creation.bat_ to create and initialize your local DB.
 
 # Run <a name="local">
-After completing all the configuration steps, you can launch the application locally, as an Heroku app.
+After completing all the configuration steps, you can launch the application locally, as an Heroku app:
+
+`npm start`
 
 If you use Windows, you can use these bat scripts with cmd:
 1. Starts the PostgreSQL DB using _start_postgres.bat_ (optional)
