@@ -20,7 +20,7 @@ Enter the l4w folder, install the dependencies and build the application (requir
 
 `npm install`
 
-`npm build`
+`npm run build`
 
 
 There are a couple of modules which should be globally available:
