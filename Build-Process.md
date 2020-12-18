@@ -24,7 +24,7 @@ Three different Grunt build tasks are available:
 # Remote build process <a name="flow_remote" />
 
 ## Travis <a name="flow_travis" />
-Every commit on Master branch trigger a Travis CI build: https://travis-ci.org/giovannipessiva/l4w  
+Every commit on Master branch trigger a Travis CI build: https://travis-ci.com/giovannipessiva/l4w  
 The build process will call the Grunt script, and then a shell script which will commit the build output to the Deploy branch of the GitHub repository.
 
 ## Grunt <a name="flow_grunt" />
