@@ -1,11 +1,9 @@
-Here follows a description of the build & deploy process in the local environment and server-side.
-
 1. <a href="#flow_local">Local build process</a>
-1. <a href="#flow_remote">Remote build process</a>
-   1. <a href="#flow_travis">Travis</a>
+1. <a href="#flow_remote">Remote CI/CD process</a>
+   1. <a href="#flow_actions">GitHub Actions</a>
    1. <a href="#flow_grunt">Grunt</a>
    1. <a href="#flow_shell">Shell script</a>
-1. <a href="#flow_heroku">Heroku deploy</a>
+   1. <a href="#flow_heroku">Heroku deploy</a>
 
 # Local build process <a name="flow_local" />
 
@@ -23,9 +21,9 @@ Three different Grunt build tasks are available:
 
 # Remote build process <a name="flow_remote" />
 
-## Travis <a name="flow_travis" />
-Every commit on Master branch trigger a Travis CI build: https://travis-ci.com/giovannipessiva/l4w  
-The build process will call the Grunt script, and then a shell script which will commit the build output to the Deploy branch of the GitHub repository.
+## GitHub Action <a name="flow_actions" />
+Every commit on Master branch trigger a [GitHub Action](https://github.com/giovannipessiva/l4w/actions/workflows/build.yml).
+The build process will call the Grunt script, and then a shell script which will commit the build output to the "deploy" branch of the GitHub repository.
 
 ## Grunt <a name="flow_grunt" />
 Grunt will perform these tasks:
@@ -39,6 +37,5 @@ Grunt will perform these tasks:
 ## Shell script <a name="flow_shell" />
 The shell script will take the local repo modified by Grunt, remove some files and folders which are useless for the deployed app, and push everything to the Deploy branch of the GH repo.
 
-# Heroku deploy <a name="flow_heroku" />
-The Heroku app for l4w is configured to automatically deploy from the Deploy branch.
-This means that after every successful Travis build, the updated code is deployed on Heroku as a new app version.
+## Heroku deploy <a name="flow_heroku" />
+The Heroku app for l4w is configured to automatically deploy from the "deploy" branch. This means that after every successful build, the updated code is deployed on Heroku as a new app version.
